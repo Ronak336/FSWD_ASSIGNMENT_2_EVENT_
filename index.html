@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>College Tech Fest 2026</title>
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+/* Smooth scroll */
+html{
+scroll-behavior:smooth;
+}
+
+/* Dark gradient background */
+body{
+background: linear-gradient(135deg,#020617,#0f172a,#020617);
+color:white;
+}
+
+/* Glow circles */
+.circle1{
+position:fixed;
+top:-100px;
+left:-100px;
+width:300px;
+height:300px;
+background:#3b82f6;
+border-radius:50%;
+filter:blur(140px);
+opacity:0.4;
+}
+
+.circle2{
+position:fixed;
+bottom:-100px;
+right:-100px;
+width:300px;
+height:300px;
+background:#9333ea;
+border-radius:50%;
+filter:blur(140px);
+opacity:0.4;
+}
+
+/* Glass effect */
+.glass{
+background: rgba(30,41,59,0.6);
+backdrop-filter: blur(10px);
+border-radius:15px;
+border:1px solid rgba(255,255,255,0.1);
+}
+
+/* Card hover */
+.card{
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px rgba(59,130,246,0.5);
+}
+
+/* Button */
+.btn{
+background:linear-gradient(90deg,#3b82f6,#9333ea);
+transition:0.3s;
+}
+
+.btn:hover{
+opacity:0.8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="circle1"></div>
+<div class="circle2"></div>
+
+<!-- NAVBAR -->
+<nav class="glass fixed w-full z-50">
+
+<div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+<h1 class="text-2xl font-bold text-blue-400">
+TechFest 2026
+</h1>
+
+<div class="space-x-6 hidden md:flex">
+
+<a href="#home" class="hover:text-blue-400">Home</a>
+<a href="#about" class="hover:text-blue-400">About</a>
+<a href="#schedule" class="hover:text-blue-400">Schedule</a>
+<a href="#highlights" class="hover:text-blue-400">Highlights</a>
+<a href="#register" class="hover:text-blue-400">Register</a>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+<section id="home"
+class="min-h-screen flex items-center justify-center text-center px-4">
+
+<div>
+
+<h1 class="text-5xl md:text-6xl font-bold mb-6">
+
+College Tech Fest 2026 🚀
+
+</h1>
+
+<p class="text-gray-300 text-xl mb-6">
+
+Join the biggest tech event of the year.  
+Workshops, Hackathons, Coding Competitions & More!
+
+</p>
+
+<p class="text-blue-400 font-semibold mb-6">
+
+📅 March 20, 2026  
+📍 Silver Oak University, Ahmedabad
+
+</p>
+
+<a href="#register"
+class="btn px-8 py-3 rounded-full font-semibold">
+
+Register Now
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 px-4">
+
+<div class="max-w-5xl mx-auto glass p-8 text-center">
+
+<h2 class="text-4xl font-bold mb-4 text-blue-400">
+About Event
+</h2>
+
+<p class="text-gray-300 text-lg">
+
+TechFest 2026 is a college technical festival bringing together students,
+developers, and tech enthusiasts. Participate in exciting competitions,
+learn from experts, and showcase your skills.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- SCHEDULE -->
+<section id="schedule" class="py-20">
+
+<h2 class="text-4xl font-bold text-center mb-12 text-blue-400">
+
+Event Schedule
+
+</h2>
+
+<div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 px-4">
+
+<div class="glass p-6 card text-center">
+
+<i class="fas fa-code text-3xl text-blue-400 mb-3"></i>
+
+<h3 class="font-bold text-xl mb-2">
+Coding Competition
+</h3>
+
+<p class="text-gray-300">
+10:00 AM – 12:00 PM
+</p>
+
+</div>
+
+<div class="glass p-6 card text-center">
+
+<i class="fas fa-laptop text-3xl text-purple-400 mb-3"></i>
+
+<h3 class="font-bold text-xl mb-2">
+Web Development Workshop
+</h3>
+
+<p class="text-gray-300">
+12:30 PM – 2:30 PM
+</p>
+
+</div>
+
+<div class="glass p-6 card text-center">
+
+<i class="fas fa-trophy text-3xl text-yellow-400 mb-3"></i>
+
+<h3 class="font-bold text-xl mb-2">
+Hackathon
+</h3>
+
+<p class="text-gray-300">
+3:00 PM – 7:00 PM
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- HIGHLIGHTS -->
+<section id="highlights" class="py-20">
+
+<h2 class="text-4xl font-bold text-center mb-12 text-blue-400">
+
+Event Highlights
+
+</h2>
+
+<div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-6 px-4">
+
+<div class="glass p-6 text-center card">
+<i class="fas fa-users text-3xl text-blue-400 mb-3"></i>
+<p>500+ Participants</p>
+</div>
+
+<div class="glass p-6 text-center card">
+<i class="fas fa-microphone text-3xl text-purple-400 mb-3"></i>
+<p>Expert Speakers</p>
+</div>
+
+<div class="glass p-6 text-center card">
+<i class="fas fa-award text-3xl text-yellow-400 mb-3"></i>
+<p>Certificates</p>
+</div>
+
+<div class="glass p-6 text-center card">
+<i class="fas fa-gift text-3xl text-pink-400 mb-3"></i>
+<p>Exciting Prizes</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- REGISTER -->
+<section id="register" class="py-20 px-4">
+
+<div class="max-w-4xl mx-auto glass p-8 text-center">
+
+<h2 class="text-4xl font-bold mb-6 text-blue-400">
+Register Now
+</h2>
+
+<form>
+
+<input type="text"
+placeholder="Your Name"
+class="w-full p-3 rounded bg-gray-800 mb-4">
+
+<input type="email"
+placeholder="Your Email"
+class="w-full p-3 rounded bg-gray-800 mb-4">
+
+<select class="w-full p-3 rounded bg-gray-800 mb-4">
+
+<option>Select Event</option>
+<option>Coding Competition</option>
+<option>Hackathon</option>
+<option>Workshop</option>
+
+</select>
+
+<button class="btn px-8 py-3 rounded-full font-semibold">
+
+Submit Registration
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-6 text-gray-400">
+
+<p>
+© 2026 College TechFest | All Rights Reserved
+</p>
+
+<div class="mt-4 space-x-4">
+
+<i class="fab fa-instagram hover:text-blue-400"></i>
+<i class="fab fa-linkedin hover:text-blue-400"></i>
+<i class="fab fa-github hover:text-blue-400"></i>
+
+</div>
+
+</footer>
+
+</body>
+</html>
